@@ -1,0 +1,41 @@
+{
+  "startDate": "2026-12-18",
+  "avgSpeedKmh": 80,
+  "maxDriveMinutesPerDay": 360,
+  "maxKmPerDay": 520,
+  "fuelLitersPer100Km": 8,
+  "fuelPricePerLiter": 1.6,
+  "stops": [
+    {
+      "name": "Aurora Bay",
+      "kmFromPrev": 0,
+      "scenic": 3
+    },
+    {
+      "name": "Palm Junction",
+      "kmFromPrev": 180,
+      "scenic": 4
+    },
+    {
+      "name": "Coral Cliffs",
+      "kmFromPrev": 240,
+      "scenic": 5,
+      "restDays": 1
+    },
+    {
+      "name": "Dune Town",
+      "kmFromPrev": 310,
+      "scenic": 3
+    },
+    {
+      "name": "Lagoon Port",
+      "kmFromPrev": 150,
+      "scenic": 4
+    },
+    {
+      "name": "Sunset Cape",
+      "kmFromPrev": 390,
+      "scenic": 5
+    }
+  ]
+}
